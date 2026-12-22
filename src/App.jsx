@@ -5,10 +5,17 @@ import mainLogo from './list.png';
 import img from './img.png';
 import imgCards from './imgCards.png';
 import { logoImg } from './data.js';
+import TextFirstPage from './add.jsx';
 
 function App() {
-  if (window.location.href.includes('nuynakanacum')) {
+  const path = window.location.pathname.replace(/\/+$/, '') || '/';
+
+  if (path === '/nuynakanacum') {
     return <Nuynakanacum />;
+  }
+
+  if (path === '/add') {
+    return <TextFirstPage />;
   }
 
   return (
@@ -23,14 +30,17 @@ function App() {
             alt="Bag Icon"
           />
           <a
-            href="nuynakanacum"
+            href="/nuynakanacum"
             className="text-[#0586f0] border border-[#0586f0] font-bold p-2 rounded-full w-[100px] text-center hover:bg-[#c6e1f7]"
           >
             Մուտք
           </a>
-          <button className="text-white bg-[#008dff] font-bold p-2 rounded-full hover:bg-[#53b1fc]">
+          <a
+            href="/add"
+            className="text-white bg-[#008dff] font-bold p-2 rounded-full hover:bg-[#53b1fc]"
+          >
             Տեղադրել հայտարարություն
-          </button>
+          </a>
         </div>
       </div>
 

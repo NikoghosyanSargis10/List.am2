@@ -9,7 +9,7 @@ function TextFirstPage() {
     <>
       <Header />
        
-      <div className="flex pl-30 pt-6">
+      <div className="flex pl-30">
           <img src={logoImg} alt="List.am" />
       </div>
 
