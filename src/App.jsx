@@ -5,7 +5,8 @@ import mainLogo from './list.png';
 import img from './img.png';
 import imgCards from './imgCards.png';
 import { logoImg } from './data.js';
-import TextFirstPage from './add.jsx';
+import TextFirstPage from './add';
+import Zambyux from './Zambyux';
 
 function App() {
   const path = window.location.pathname.replace(/\/+$/, '') || '/';
@@ -16,6 +17,10 @@ function App() {
 
   if (path === '/add') {
     return <TextFirstPage />;
+  }
+
+  if (path === '/zambyux') {
+    return <Zambyux />;
   }
 
   return (
@@ -80,7 +85,9 @@ function App() {
     </div>
   </div>
   <div>
-    <img className="w-85 mr-10 h-110 rounded-[20px] object-cover" src="https://upa.list.am/listcamp_29.jpg?v=1789392453" alt="Ad Banner"/>
+   <a href="/zambyux" >
+      <img className="w-85 mr-10 h-110 rounded-[20px] object-cover" src="https://upa.list.am/listcamp_29.jpg?v=1789392453" alt="Ad Banner"/>
+    </a>
   </div>
 </div>
 
