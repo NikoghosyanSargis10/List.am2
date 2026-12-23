@@ -29,11 +29,13 @@ function App() {
       <div className="flex justify-around items-center">
         <img src={mainLogo} alt="List.am" />
         <div className="flex items-center gap-4">
-          <img
-            className="w-15 h-15 ml-40"
-            src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKUAAACUCAMAAADF0xngAAAAY1BMVEX///8aGhoAAAD19fUNDQ1kZGQSEhIoKCjs7OxSUlIYGBgEBARubm7IyMgWFhalpaWrq6shISF/f3/V1dW1tbWZmZlKSkpFRUXj4+NaWlrAwMAuLi6SkpKLi4s/Pz+fn583Nzf5f0slAAACT0lEQVR4nO3b23ajIBiGYf1Ba4iKikbNZjr3f5WDaFbTqG2cYYGd9T1HacjBuwhQswsCAAAAAAAAAAAAAID/EkuShPmO+Fomb2l/6NNKKt8pa1h9KImOnPMjUXko9jij7Hwhnod3OafLeXedrOI8/IzzameZyYnGeRT6+eZcjPNJp8R32CMdabpiojZKo5YoNn/vK7M3kYL4VXWMsU5dczLzSb3vtA9XE8nL28N9t9KsU7p6q3qiymFNxmH26d5zODzrebmXk7Mis1Wec5TZUFR5aZpRwzEpeD0bqIe9nvN9TGYzTCWl87ORpWak8dA0V+r1J+JsYSSL9WTGpfOiJcOE8XZxqB32OTnuWaRofY+YfTXbVj7UpmS+d74bc6swJUvLUi9MM1Y4LlqCyn+mssltrGTZAjlVTg92vo2iML8zFxVZ1/J8ToyVp3EsjNxGNiTuwqnyVyxmxrEiuI85/j8UPb18MJXhMl3ZTmPc7WT+oMqcjKnyQgumyt/6Zu6nMi/fpZRFOu3xQs4U1bTHaynfh0tlD5Xxm7n51XmpHs7Lt9hTpbmkfPFUZ6hcgUp7flzlsI8FdYsP64Z3OMZrdc+VQa+P7LUX3ZUeG9+E8V0ZZM36JZlqprXgvfIlqFyDSntQaQ8q7UGlPai0B5X2oNIeVNqDSntQaQ8q7UGlPai0B5X2oNIeVNozVibsdYmnShGmW+jH+/l8/LjFDj7Ff5HrSvqrSnJbeTbfnt/qSGenlYGMDttF0m3k+KuOrXb2JXsAAAAAAAAAAAAAgK3+AJpLKyuP6NwyAAAAAElFTkSuQmCC"
-            alt="Bag Icon"
-          />
+          <a href="/zambyux" aria-label="Բացել զամբյուղը">
+            <img
+              className="w-15 h-15 ml-40"
+              src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKUAAACUCAMAAADF0xngAAAAY1BMVEX///8aGhoAAAD19fUNDQ1kZGQSEhIoKCjs7OxSUlIYGBgEBARubm7IyMgWFhalpaWrq6shISF/f3/V1dW1tbWZmZlKSkpFRUXj4+NaWlrAwMAuLi6SkpKLi4s/Pz+fn583Nzf5f0slAAACT0lEQVR4nO3b23ajIBiGYf1Ba4iKikbNZjr3f5WDaFbTqG2cYYGd9T1HacjBuwhQswsCAAAAAAAAAAAAAID/EkuShPmO+Fomb2l/6NNKKt8pa1h9KImOnPMjUXko9jij7Hwhnod3OafLeXedrOI8/IzzameZyYnGeRT6+eZcjPNJp8R32CMdabpiojZKo5YoNn/vK7M3kYL4VXWMsU5dczLzSb3vtA9XE8nL28N9t9KsU7p6q3qiymFNxmH26d5zODzrebmXk7Mis1Wec5TZUFR5aZpRwzEpeD0bqIe9nvN9TGYzTCWl87ORpWak8dA0V+r1J+JsYSSL9WTGpfOiJcOE8XZxqB32OTnuWaRofY+YfTXbVj7UpmS+d74bc6swJUvLUi9MM1Y4LlqCyn+mssltrGTZAjlVTg92vo2iML8zFxVZ1/J8ToyVp3EsjNxGNiTuwqnyVyxmxrEiuI85/j8UPb18MJXhMl3ZTmPc7WT+oMqcjKnyQgumyt/6Zu6nMi/fpZRFOu3xQs4U1bTHaynfh0tlD5Xxm7n51XmpHs7Lt9hTpbmkfPFUZ6hcgUp7flzlsI8FdYsP64Z3OMZrdc+VQa+P7LUX3ZUeG9+E8V0ZZM36JZlqprXgvfIlqFyDSntQaQ8q7UGlPai0B5X2oNIeVNqDSntQaQ8q7UGlPai0B5X2oNIeVNozVibsdYmnShGmW+jH+/l8/LjFDj7Ff5HrSvqrSnJbeTbfnt/qSGenlYGMDttF0m3k+KuOrXb2JXsAAAAAAAAAAAAAgK3+AJpLKyuP6NwyAAAAAElFTkSuQmCC"
+              alt="Bag Icon"
+            />
+          </a>
           <a
             href="/nuynakanacum"
             className="text-[#0586f0] border border-[#0586f0] font-bold p-2 rounded-full w-[100px] text-center hover:bg-[#c6e1f7]"
@@ -85,7 +87,7 @@ function App() {
     </div>
   </div>
   <div>
-   <a href="/zambyux" >
+  <a href="/zambyux">
       <img className="w-85 mr-10 h-110 rounded-[20px] object-cover" src="https://upa.list.am/listcamp_29.jpg?v=1789392453" alt="Ad Banner"/>
     </a>
   </div>
