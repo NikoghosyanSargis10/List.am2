@@ -1,25 +1,36 @@
-import Header from './Header';
-import Footer from './Footer';
-import Nuynakanacum from './Nuynakanacum';
-import mainLogo from './list.png';
-import img from './img.png';
-import imgCards from './imgCards.png';
-import { logoImg } from './data.js';
-import TextFirstPage from './add';
-import Zambyux from './Zambyux';
+import Header from "./Header";
+import Footer from "./Footer";
+import Nuynakanacum from "./Nuynakanacum";
+import mainLogo from "./list.png";
+import img from "./img.png";
+import imgCards from "./imgCards.png";
+import { logoImg, forCarts } from "./data.js";
+import TextFirstPage from "./add";
+import Zambyux from "./Zambyux";
+import { useCounterStore } from "./forZustand.js";
+import { useState, useEffect } from "react";
 
 function App() {
-  const path = window.location.pathname.replace(/\/+$/, '') || '/';
+  const fav = useCounterStore((state) => state.fav);
+  const posts = useCounterStore((state) => state.posts);
+  const fetchPosts = useCounterStore((state) => state.fetchPosts);
+  const [page, setPage] = useState(1);
 
-  if (path === '/nuynakanacum') {
+  useEffect(() => {
+    fetchPosts();
+  }, []);
+
+  const path = window.location.pathname.replace(/\/+$/, "") || "/";
+
+  if (path === "/nuynakanacum") {
     return <Nuynakanacum />;
   }
 
-  if (path === '/add') {
+  if (path === "/add") {
     return <TextFirstPage />;
   }
 
-  if (path === '/zambyux') {
+  if (path === "/zambyux") {
     return <Zambyux />;
   }
 
@@ -38,14 +49,12 @@ function App() {
           </a>
           <a
             href="/nuynakanacum"
-            className="text-[#0586f0] border border-[#0586f0] font-bold p-2 rounded-full w-[100px] text-center hover:bg-[#c6e1f7]"
-          >
+            className="text-[#0586f0] border border-[#0586f0] font-bold p-2 rounded-full w-[100px] text-center hover:bg-[#c6e1f7]">
             Մուտք
           </a>
           <a
             href="/add"
-            className="text-white bg-[#008dff] font-bold p-2 rounded-full hover:bg-[#53b1fc]"
-          >
+            className="text-white bg-[#008dff] font-bold p-2 rounded-full hover:bg-[#53b1fc]">
             Տեղադրել հայտարարություն
           </a>
         </div>
@@ -67,31 +76,67 @@ function App() {
       </div>
 
       <div className="flex justify-center items-start gap-8 mt-6 ml-50">
-  <div className="flex flex-col gap-4">
-    <div className="bg-white p-3 rounded-2xl shadow-sm border border-gray-100">
-      <p className="text-lg font-bold mb-4">Բիզնես էջեր</p>
-      <div className="flex gap-4">
-        <img className="w-25 h-25 rounded-xl" src={logoImg[0]} alt="Logo" />
-        <img className="w-25 h-25 rounded-xl" src={logoImg[1]} alt="Logo" />
-        <img className="w-25 h-25 rounded-xl" src={logoImg[2]} alt="Logo" />
-        <img className="w-25 h-25 rounded-xl" src={logoImg[3]} alt="Logo" />
-        <img className="w-25 h-25 rounded-xl" src={logoImg[4]} alt="Logo" />
-        <img className="w-25 h-25 rounded-xl" src={logoImg[5]} alt="Logo" />
-        <img className="w-25 h-25 rounded-xl" src={logoImg[6]} alt="Logo" />
-        <img className="w-25 h-25 rounded-xl" src={logoImg[7]} alt="Logo" />
-      </div>
-    </div>
+        <div className="flex flex-col gap-4">
+          <div className="bg-white p-3 rounded-2xl shadow-sm border border-gray-100">
+            <p className="text-lg font-bold mb-4">Բիզնես էջեր</p>
+            <div className="flex gap-4">
+              <img
+                className="w-25 h-25 rounded-xl"
+                src={logoImg[0]}
+                alt="Logo"
+              />
+              <img
+                className="w-25 h-25 rounded-xl"
+                src={logoImg[1]}
+                alt="Logo"
+              />
+              <img
+                className="w-25 h-25 rounded-xl"
+                src={logoImg[2]}
+                alt="Logo"
+              />
+              <img
+                className="w-25 h-25 rounded-xl"
+                src={logoImg[3]}
+                alt="Logo"
+              />
+              <img
+                className="w-25 h-25 rounded-xl"
+                src={logoImg[4]}
+                alt="Logo"
+              />
+              <img
+                className="w-25 h-25 rounded-xl"
+                src={logoImg[5]}
+                alt="Logo"
+              />
+              <img
+                className="w-25 h-25 rounded-xl"
+                src={logoImg[6]}
+                alt="Logo"
+              />
+              <img
+                className="w-25 h-25 rounded-xl"
+                src={logoImg[7]}
+                alt="Logo"
+              />
+            </div>
+          </div>
 
-    <div>
-      <img src={imgCards} alt="List.am" />
-    </div>
-  </div>
-  <div>
-  <a href="/zambyux">
-      <img className="w-85 mr-10 h-110 rounded-[20px] object-cover" src="https://upa.list.am/listcamp_29.jpg?v=1789392453" alt="Ad Banner"/>
-    </a>
-  </div>
-</div>
+          <div>
+            <img src={imgCards} alt="List.am" />
+          </div>
+        </div>
+        <div>
+          <a href="/zambyux">
+            <img
+              className="w-85 mr-10 h-110 rounded-[20px] object-cover"
+              src="https://upa.list.am/listcamp_29.jpg?v=1789392453"
+              alt="Ad Banner"
+            />
+          </a>
+        </div>
+      </div>
 
       <Footer />
     </>
