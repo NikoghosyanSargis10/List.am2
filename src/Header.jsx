@@ -11,7 +11,9 @@ function Header() {
         </div>
       </div>
       <div className="flex items-center gap-7 bg-[#000000] p-4">
-        <p className="text-white text-sm">Տեղեկանք</p>
+        <a href="/texekanq" className="text-white text-sm">
+          Տեղեկանք
+        </a>
         <p className="text-white text-sm">Հետադարձ կապ</p>
         <img
           className="w-6 h-4"

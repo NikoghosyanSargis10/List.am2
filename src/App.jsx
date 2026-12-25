@@ -8,17 +8,16 @@ import { logoImg } from "./data.js";
 import TextFirstPage from "./add";
 import Zambyux from "./Zambyux";
 import { useCounterStore } from "./forZustand.js";
-import { useState, useEffect } from "react";
+import { useEffect } from "react";
 import { ForPrintCards } from "./forPrintCards.jsx";
+import Texekanq from "./texekanq.jsx";
 
 function App() {
-  const fav = useCounterStore((state) => state.fav);
   const fetchFavs = useCounterStore((state) => state.fetchFavs);
-  const [page, setPage] = useState(1);
 
   useEffect(() => {
     fetchFavs();
-  }, []);
+  }, [fetchFavs]);
 
   const path = window.location.pathname.replace(/\/+$/, "") || "/";
 
@@ -32,6 +31,9 @@ function App() {
 
   if (path === "/zambyux") {
     return <Zambyux />;
+  }
+  if (path === "/texekanq") {
+    return <Texekanq />;
   }
 
   return (
