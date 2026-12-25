@@ -4,20 +4,20 @@ import Nuynakanacum from "./Nuynakanacum";
 import mainLogo from "./list.png";
 import img from "./img.png";
 import imgCards from "./imgCards.png";
-import { logoImg, forCarts } from "./data.js";
+import { logoImg } from "./data.js";
 import TextFirstPage from "./add";
 import Zambyux from "./Zambyux";
 import { useCounterStore } from "./forZustand.js";
 import { useState, useEffect } from "react";
+import { ForPrintCards } from "./forPrintCards.jsx";
 
 function App() {
   const fav = useCounterStore((state) => state.fav);
-  const posts = useCounterStore((state) => state.posts);
-  const fetchPosts = useCounterStore((state) => state.fetchPosts);
+  const fetchFavs = useCounterStore((state) => state.fetchFavs);
   const [page, setPage] = useState(1);
 
   useEffect(() => {
-    fetchPosts();
+    fetchFavs();
   }, []);
 
   const path = window.location.pathname.replace(/\/+$/, "") || "/";
@@ -137,7 +137,10 @@ function App() {
           </a>
         </div>
       </div>
-
+      <div className="grid grid-cols-4 gap-4 mt-6 mb-6 ml-50">
+        <h1 className="text-2xl font-bold mb-4 col-span-4">Առաջարկություններ ձեզ համար</h1>
+        <ForPrintCards />
+      </div>
       <Footer />
     </>
   );
